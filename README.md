@@ -6,7 +6,7 @@
   <a href="https://github.com/reeyamdave-tech/hl7-fhir-pipeline"><img src="https://img.shields.io/badge/Project-HL7%20%E2%86%92%20FHIR-0f766e?style=flat" alt="HL7 to FHIR project"></a>
   <a href="https://github.com/reeyamdave-tech/medical-qa-nlp"><img src="https://img.shields.io/badge/Project-Medical%20NLP-7c3aed?style=flat" alt="Medical NLP project"></a>
 </p>
-I started in patient care as a CNA and phlebotomist, and spent six years entering EHR records and ICD-10-CM codes. Now I build the data side: HL7 and FHIR interfaces, clinical data analysis, and healthcare NLP. I'm looking for entry-level roles in health informatics, clinical data, and interface analysis.
+I started in patient care as a nursing assistant and phlebotomist, and spent six years entering EHR records and ICD-10-CM codes. Now I build the data side: HL7 and FHIR interfaces, clinical data analysis, and healthcare NLP. I'm looking for entry-level roles in health informatics, clinical data, and interface analysis.
 ---
 🩺 HL7 v2 → FHIR Integration Pipeline
 Interface engine · Dec 2026
